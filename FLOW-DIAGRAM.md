@@ -1,0 +1,1 @@
+![](https://github.com/annapunsola/Halloween/blob/master/diagrama%20flux%20usos_page-0001%20(1).jpg)
