@@ -1,2 +1,2 @@
-In this project we have learned how to apply everything that we have worked with Arduino during these first weeks, we think that is better apply all the concepts in a project because is the better way to understand them.
-For example, how we wanted to connect so many led, we have realized that it's better to connect led in parallel than in series in order to potentiate the light. 
+In this project we have learned how to apply everything that we have worked with Arduino during these first weeks. We think that is better to apply all the concepts in a project because is the best way to understand them.
+For example, we wanted to connect so many LEDs and we have realized that it's better to connect them in parallel than in series in order to potentiate the light. 
